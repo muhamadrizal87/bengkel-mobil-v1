@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Engine Car Service | Tangerang's Most Trusted Workshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        :root {
+            --drift-red: #e60000;
+            --drift-dark: #050505;
+        }
+
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+            background-color: var(--drift-dark); 
+            color: #fff; 
+            overflow-x: hidden; 
+        }
+
+        .font-drift { font-family: 'Anton', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+        
+        /* Effect Neon & Glitch */
+        .neon-glow { text-shadow: 0 0 15px rgba(230, 0, 0, 0.8); }
+        .red-line { height: 4px; background: linear-gradient(90deg, var(--drift-red), transparent); }
+
+        /* Scroller Animasi Testimoni */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(calc(-350px * 7)); }
+        }
+        .testimonial-track {
+            display: flex;
+            width: calc(350px * 26); /* 13 item x 2 untuk looping halus */
+            animation: scroll 40s linear infinite;
+        }
+        .testimonial-card {
+            width: 350px;
+            flex-shrink: 0;
+            padding: 20px;
+        }
+
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(5,5,5,0.4), var(--drift-dark)), 
+                        url('https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .skew-element { transform: skewX(-12deg); }
+        .unskew { transform: skewX(12deg); }
+
+        .btn-drift {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        .btn-drift:hover {
+            box-shadow: 0 0 30px var(--drift-red);
+            transform: skewX(-12deg) translateY(-5px);
+        }
+
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(230, 0, 0, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(230, 0, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(230, 0, 0, 0); }
+        }
+        .emergency-pulse { animation: pulse-red 1.5s infinite; }
+    </style>
+</head>
+<body>
+
+    <div class="bg-red-700 text-white py-3 px-4 text-center font-bold sticky top-0 z-[60] border-b border-white/10">
+        <a href="https://wa.me/6285213803177?text=DARURAT:%20Mohon%20bantuan%20bengkel%20panggilan%20ke%20lokasi%20saya" class="hover:underline tracking-tighter md:tracking-widest">
+            <i class="fas fa-shipping-fast animate-bounce mr-2"></i> LAYANAN BENGKEL PANGGILAN TANGERANG: 0852-1380-3177 <i class="fas fa-phone-alt ml-2"></i>
+        </a>
+    </div>
+
+    <nav class="bg-black/80 backdrop-blur-xl border-b border-white/5 py-4 sticky top-[48px] z-50">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-red-600 p-2 skew-element">
+                    <i class="fas fa-car-burst text-white text-2xl unskew"></i>
+                </div>
+                <span class="font-drift text-3xl italic">BENGKEL MOBIL<span class="text-red-600"> AUTO ENGINE CAR SERVICE</span></span>
+            </div>
+            <div class="hidden lg:flex space-x-10 font-bold text-xs uppercase tracking-[0.2em]">
+                <a href="#about" class="hover:text-red-600 transition">History</a>
+                <a href="#service" class="hover:text-red-600 transition">Services</a>
+                <a href="#promo" class="hover:text-red-600 transition">Hot Deal</a>
+                <a href="https://wa.me/6285213803177" class="text-red-600 border border-red-600 px-4 py-1 hover:bg-red-600 hover:text-white transition">WhatsApp Kami</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-bg min-h-screen flex items-center relative py-20">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="animate__animated animate__fadeInLeft">
+                <div class="red-line w-32 mb-6"></div>
+                <h2 class="text-red-600 font-bold tracking-[0.5em] mb-4 uppercase">Bengkel Mobil Tangerang</h2>
+                <h1 class="font-drift text-7xl md:text-9xl mb-6 leading-none neon-glow">MOBIL SEHAT.<br>HATI <span class="text-red-600">TENANG.</span></h1>
+                <p class="text-gray-400 text-xl mb-10 border-l-4 border-red-600 pl-6 italic">
+                    Solusi Otomotif Presisi Sejak 2010. Kami tidak hanya memperbaiki mesin, kami menjaga performa aset berharga Anda.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="https://wa.me/6285213803177?text=Halo%20Auto%20Engine,%20saya%20ingin%20booking%20service" class="bg-red-600 text-white font-drift text-xl px-12 py-5 skew-element btn-drift">
+                        <span class="unskew inline-block">BOOKING SERVICE</span>
+                    </a>
+                    <a href="https://wa.me/6285213803177?text=Halo%20Auto%20Engine,%20saya%20butuh%20layanan%20panggilan" class="bg-white text-black font-drift text-xl px-12 py-5 skew-element btn-drift emergency-pulse">
+                        <span class="unskew inline-block text-red-600"><i class="fas fa-map-marker-alt mr-2"></i>PANGGIL MEKANIK</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hidden lg:block animate__animated animate__fadeInRight">
+                <div class="relative p-10">
+                    <div class="absolute inset-0 border-4 border-red-600 skew-element opacity-20"></div>
+                    <img src="work.jpg" alt="Mechanic Work" class="skew-element grayscale hover:grayscale-0 transition duration-700 shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-white text-black overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-3 gap-12 items-center">
+                <div class="lg:col-span-1">
+                    <h2 class="font-drift text-6xl mb-6 leading-none">DEDIKASI <span class="text-red-600 italic">TANPA KOMPROMI.</span></h2>
+                    <p class="text-gray-600 mb-8">Berdiri sejak 2010, Auto Engine Car Service telah menangani ribuan masalah mesin dengan satu filosofi: Kejujuran, Di tangan mekanik senior kami, setiap baut diperlakukan dengan presisi.</p>
+                </div>
+                <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+                    <div class="p-8 border-2 border-black skew-element hover:bg-black hover:text-white transition group">
+                        <div class="unskew">
+                            <h3 class="font-drift text-2xl mb-4 group-hover:text-red-600">15 TAHUN JAM TERBANG</h3>
+                            <p class="text-sm">Pengalaman matang menangani mobil Jepang, Eropa, dan Lokal sejak 2010.</p>
+                        </div>
+                    </div>
+                    <div class="p-8 border-2 border-black skew-element hover:bg-black hover:text-white transition group">
+                        <div class="unskew">
+                            <h3 class="font-drift text-2xl mb-4 group-hover:text-red-600">TRANSPARANSI TOTAL</h3>
+                            <p class="text-sm">Estimasi biaya jujur di awal. Tidak ada biaya siluman, tidak ada sparepart palsu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service" class="py-32 bg-black relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="font-drift text-6xl md:text-8xl mb-4">SERVICE <span class="text-red-600 italic">KAMI</span></h2>
+                <div class="red-line w-64 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-zinc-900/50 p-10 border-l-4 border-red-600 group hover:bg-red-600 transition duration-500">
+                    <i class="fas fa-oil-can text-5xl mb-6 group-hover:text-white text-red-600"></i>
+                    <h3 class="font-drift text-3xl mb-4">Service Berkala</h3>
+                    <p class="text-gray-400 group-hover:text-white">Proses perawatan dan perbaikan rutin kendaraan yang meliputi penggantian pelumas pada mesin untuk menjaga performa mesin tetap di puncaknya.</p>
+                </div>
+                <div class="bg-zinc-900/50 p-10 border-l-4 border-red-600 group hover:bg-red-600 transition duration-500">
+                    <i class="fas fa-microchip text-5xl mb-6 group-hover:text-white text-red-600"></i>
+                    <h3 class="font-drift text-3xl mb-4">Mesin (Engine System)</h3>
+                    <p class="text-gray-400 group-hover:text-white">Perawatan electrical diagnosis, mechanical engine serta sistem pelumasan dan pendinginan mesin yang presisi.</p>
+                </div>
+                <div class="bg-zinc-900/50 p-10 border-l-4 border-red-600 group hover:bg-red-600 transition duration-500">
+                    <i class="fas fa-gears text-5xl mb-6 group-hover:text-white text-red-600"></i>
+                    <h3 class="font-drift text-3xl mb-4">Kaki-Kaki & Transmisi</h3>
+                    <p class="text-gray-400 group-hover:text-white">Meliputi automatic/manual transmission, suspension system, brake system, dan steering system (Power Steering).</p>
+                </div>
+                <div class="bg-zinc-900/50 p-10 border-l-4 border-red-600 group hover:bg-red-600 transition duration-500">
+                    <i class="fas fa-bolt text-5xl mb-6 group-hover:text-white text-red-600"></i>
+                    <h3 class="font-drift text-3xl mb-4">AC / Electrical</h3>
+                    <p class="text-gray-400 group-hover:text-white">Perawatan Air Conditioner, electrical wiring system dan diagnosa komponen elektrikal menyeluruh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="promo" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-red-600 skew-y-3 origin-left -z-10 shadow-2xl"></div>
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-black">
+            <div class="mb-8 md:mb-0">
+                <h2 class="font-drift text-6xl">HARGA <span class="text-white">GILA!</span></h2>
+                <p class="text-2xl font-bold uppercase tracking-widest italic">Service Ringan Cuma Rp 200.000 + GRATIS Cek Up!</p>
+            </div>
+            <a href="https://wa.me/6285213803177?text=SAYA%20MAU%20PROMO%20200RB" class="bg-black text-white font-drift text-3xl px-12 py-6 border-4 border-white hover:bg-white hover:text-black transition duration-300">
+                AMBIL SEKARANG!
+            </a>
+        </div>
+    </section>
+    <section id="gallery" class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <h2 class="font-drift text-5xl md:text-7xl leading-none">WORK <span class="text-red-600">GALLERY</span></h2>
+                    <div class="red-line w-48 mt-2"></div>
+                </div>
+                <p class="hidden md:block text-gray-500 italic uppercase tracking-widest text-sm">Every Detail Matters</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden aspect-square skew-element border-2 border-zinc-800">
+                    <img src="galerry1.jpg" alt="Work 1" class="unskew scale-125 object-cover w-full h-full group-hover:scale-150 transition duration-700">
+                    <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden aspect-square skew-element border-2 border-zinc-800">
+                    <img src="galerry2.jpg" alt="Work 2" class="unskew scale-125 object-cover w-full h-full group-hover:scale-150 transition duration-700">
+                    <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden aspect-square skew-element border-2 border-zinc-800">
+                    <img src="galerry3.jpg" alt="Work 3" class="unskew scale-125 object-cover w-full h-full group-hover:scale-150 transition duration-700">
+                    <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                </div>
+                <div class="group relative overflow-hidden aspect-square skew-element border-2 border-zinc-800">
+                    <img src="galerry4.jpg" alt="Work 4" class="unskew scale-125 object-cover w-full h-full group-hover:scale-150 transition duration-700">
+                    <div class="absolute inset-0 bg-red-600/20 opacity-0 group-hover:opacity-100 transition duration-300"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="owner" class="relative py-24 md:py-32 overflow-hidden bg-black border-t border-zinc-900">
+    
+        <div class="absolute inset-0 opacity-10 pointer-events-none z-0">
+            <div class="flex h-full animate-scroll-left">
+                <img src="branding1.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding2.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding3.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding4.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding1.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding2.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding3.jpg" class="h-full w-auto object-cover grayscale px-2">
+                <img src="branding4.jpg" class="h-full w-auto object-cover grayscale px-2">
+            </div>
+        </div>
+    
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                
+                <div class="relative order-2 lg:order-1 flex justify-center lg:block mt-16 lg:mt-0">
+                    <div class="relative w-1/2 max-w-[220px] lg:max-w-none lg:w-full group">
+                        
+                        <div class="absolute -inset-2 md:-inset-4 border-2 md:border-4 border-red-600 skew-element -z-10 opacity-80"></div>
+                        
+                        <div class="skew-element overflow-hidden shadow-2xl border border-white/20 bg-zinc-800">
+                            <img src="fotoowner.jpg" alt="Pak Djo Auto Engine" 
+                                 class="w-full unskew object-cover object-top h-[250px] md:h-[450px] lg:h-auto grayscale hover:grayscale-0 transition duration-500">
+                        </div>
+    
+                        <div class="absolute -bottom-2 -left-4 md:bottom-4 md:left-4 bg-red-600 px-3 py-1 md:px-6 md:py-2 skew-element shadow-lg">
+                            <span class="unskew block font-drift text-[10px] md:text-2xl tracking-tighter text-white uppercase italic">MASTER MECHANIC</span>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="order-1 lg:order-2 animate__animated animate__fadeInRight">
+                    <div class="red-line w-20 mb-6"></div>
+                    <h2 class="font-drift text-5xl md:text-7xl mb-4 leading-none text-white">THE <span class="text-red-600 italic">OWNER</span></h2>
+                    <h3 class="text-2xl md:text-3xl font-bold mb-8 text-zinc-300 uppercase tracking-tighter leading-tight">
+                        PAK DJO — <span class="text-white italic">Auto Specialist Since 2010</span>
+                    </h3>
+                    
+                    <div class="space-y-6 text-zinc-400 text-base md:text-lg leading-relaxed">
+                        <p>
+                            Bukan sekadar pemilik bengkel, <strong class="text-white">Pak Djo</strong> adalah figur sentral di dunia otomotif Tangerang. Terjun langsung ke dapur pacu sejak 2010, beliau membangun <span class="text-red-600 font-bold tracking-widest">AUTO ENGINE CAR SERVICE</span> dengan standar presisi tinggi yang jarang ditemukan di bengkel umum.
+                        </p>
+                        <p>
+                            Dedikasinya terhadap komunitas tidak perlu diragukan. Sebagai <strong class="text-white italic underline decoration-red-600">Ketua Komunitas Honda Accord Executive (HAE) Tangerang</strong> dan anggota aktif di <strong class="text-white">Komunitas Honda Indonesia</strong>, Pak Djo membawa ilmu teknis dari komunitas ke meja kerja bengkelnya.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-3 md:gap-4 pt-6 text-[10px] md:text-xs font-bold tracking-widest">
+                            <div class="bg-zinc-900 text-white px-4 py-2 border-l-4 border-red-600 skew-element hover:bg-red-600 transition duration-300">
+                                <span class="unskew inline-block">CHAIRMAN HAE TANGERANG</span>
+                            </div>
+                            <div class="bg-zinc-900 text-white px-4 py-2 border-l-4 border-red-600 skew-element hover:bg-red-600 transition duration-300">
+                                <span class="unskew inline-block">HAE COMMUNITY</span>
+                            </div>
+                            <div class="bg-zinc-900 text-white px-4 py-2 border-l-4 border-red-600 skew-element hover:bg-red-600 transition duration-300">
+                                <span class="unskew inline-block uppercase italic">Expertise Since 2010</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+    
+    <style>
+        @keyframes scroll-left {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-scroll-left {
+            animation: scroll-left 40s linear infinite;
+            display: flex;
+            width: 200%; /* Sesuai jumlah foto untuk seamless loop */
+        }
+    </style>
+    <section id="testimoni" class="py-32 bg-zinc-900 overflow-hidden">
+        <h2 class="font-drift text-5xl text-center mb-20 italic">REAL TESTIMONY <span class="text-red-600">FROM STREETS</span></h2>
+        
+        <div class="testimonial-slider relative">
+            <div class="testimonial-track">
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Pelayanan nya memuaskan topmarjotop 👏👏. Di tunggu ngopi bareng di bengkel baru om!"</p>
+                            <span class="font-drift text-red-600">DADDY DIAS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Rekomended. Tempatnya nyaman dan pengerjaan teliti. Service ringan jadi unggulan."</p>
+                            <span class="font-drift text-red-600">NUSAPOST CHANNEL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Mekanik paling jujur yang pernah saya temui di Tangerang. Mobil berasa baru."</p>
+                            <span class="font-drift text-red-600">REZA PRATAMA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Power steering bocor beres total. Harganya bersahabat banget."</p>
+                            <span class="font-drift text-red-600">ANDI WIJAYA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Bengkel panggilan tercepat. Mogok di jalan langsung ditolong."</p>
+                            <span class="font-drift text-red-600">BUDI SANTOSO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"AC jadi dingin nusuk ke tulang. Mantap pengerjaannya!"</p>
+                            <span class="font-drift text-red-600">SITI AISYAH</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Pengerjaan rapih banget, gak ada oli berceceran. Top!"</p>
+                            <span class="font-drift text-red-600">KEVIN JO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Tune up disini bikin tarikan mobil enteng lagi."</p>
+                            <span class="font-drift text-red-600">HENDRA G</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Beneran spesialis kaki-kaki. Bunyi gluduk hilang semua."</p>
+                            <span class="font-drift text-red-600">DENI RAMDAN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Tempatnya bersih buat bengkel, mekaniknya ramah."</p>
+                            <span class="font-drift text-red-600">LINDA W</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Service rutin selalu kesini sejak 2015. Puas banget."</p>
+                            <span class="font-drift text-red-600">AHMAD FAUZI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Gak pernah nyesel langganan disini. Mekanik senior emang beda."</p>
+                            <span class="font-drift text-red-600">EKO S</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="bg-black p-6 border-b-4 border-red-600 skew-element">
+                        <div class="unskew">
+                            <p class="italic text-sm mb-4">"Topmarjotop pokoknya, harga transparan parah!"</p>
+                            <span class="font-drift text-red-600">DANI KRIS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card"><div class="bg-black p-6 border-b-4 border-red-600 skew-element"><div class="unskew"><p class="italic text-sm mb-4">"Pelayanan nya memuaskan topmarjotop 👏👏. Di tunggu ngopi bareng di bengkel baru om!"</p><span class="font-drift text-red-600">DADDY DIAS</span></div></div></div>
+                <div class="testimonial-card"><div class="bg-black p-6 border-b-4 border-red-600 skew-element"><div class="unskew"><p class="italic text-sm mb-4">"Rekomended. Tempatnya nyaman dan pengerjaan teliti. Service ringan jadi unggulan."</p><span class="font-drift text-red-600">NUSAPOST CHANNEL</span></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-24 bg-black border-t-8 border-red-600">
+        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-20">
+            <div>
+                <h2 class="font-drift text-7xl mb-10 leading-none">CARI <span class="text-red-600">KAMI.</span></h2>
+                <div class="space-y-6 mb-12">
+                    <p class="text-2xl italic"><i class="fas fa-map-marker-alt text-red-600 mr-4"></i> Jalan Raya Pasar Kemis Jatiuwung, RT.6/RW.2, Sukamantri, Kec. Ps. Kemis, Kabupaten Tangerang, Banten 15560</p>
+                    <p class="text-2xl font-bold"><i class="fas fa-phone-alt text-red-600 mr-4"></i> 0852-1380-3177</p>
+                    <p class="text-gray-500">Buka Setiap Hari: 08.00 - 17.00 WIB</p>
+                </div>
+                <div class="aspect-video w-full bg-zinc-800 border-4 border-red-600 skew-element overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15867.248316710418!2d106.55!3d-6.15!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMDknMDAuMCJTIDEwNsKwMzMnMDAuMCJF!5e0!3m2!1sid!2sid!4v1620000000000!5m2!1sid!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="unskew scale-125"></iframe>
+                </div>
+            </div>
+            <div class="flex flex-col justify-end text-right">
+                <div class="bg-red-600 p-10 skew-element inline-block ml-auto">
+                    <div class="unskew text-left">
+                        <h4 class="font-drift text-3xl mb-4">SIAP MELUNCUR?</h4>
+                        <p class="mb-6">Klik tombol dibawah untuk chat teknisi kami langsung lewat WhatsApp.</p>
+                        <a href="https://wa.me/6285213803177" class="bg-black text-white px-8 py-3 font-bold hover:bg-white hover:text-black transition">WHATSAPP SEKARANG</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6285213803177" class="fixed bottom-10 right-10 z-[100] bg-green-600 p-5 rounded-full shadow-2xl hover:scale-125 transition-all duration-300 emergency-pulse border-4 border-white">
+        <i class="fab fa-whatsapp text-white text-4xl"></i>
+    </a>
+
+</body>
+</html>
